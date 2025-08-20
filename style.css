@@ -1,0 +1,31 @@
+@import url("./card.css");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+main {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+body {
+    background-color: #333;
+}
+
+/* body {
+    background-color: #ffba3b;
+    background-image: url("./images.jfif");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+} */
